@@ -26,3 +26,22 @@ Works smoothly across:
 
 ## 📌 Purpose
 This project was built to practice front-end layout structuring and responsive web design using only HTML and CSS.
+
+
+# 👤 Author
+
+## Sandeep Kumar
+
+**Artificial Intelligence and Machine Learning Enthusiast**
+
+**LinkedIn**
+
+https://www.linkedin.com/in/sandeep-kumar-79497335a/
+
+**GitHub**
+
+https://github.com/sandy-sandeep-dev
+
+---
+
+⭐ If you found this project helpful, consider giving it a **Star** on GitHub.
